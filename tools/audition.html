@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Looper sounds</title>
+<style>
+:root {
+  --bg: #f7f6f3; --card: #ffffff; --text: #1d1d1f; --muted: #6b6b70; --line: #dddad3;
+  --accent: #b86b00; --keep: #2e7d32; --replace: #b86b00; --drop: #c62828; --focus: #1a73e8;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161617; --card: #222224; --text: #ececee; --muted: #a0a0a6; --line: #3a3a3e;
+    --accent: #f0a640; --keep: #66bb6a; --replace: #f0a640; --drop: #ef6b6b; --focus: #8ab4f8;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.45 -apple-system, system-ui, sans-serif; }
+header { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
+header h1 { font-size: 1.1rem; margin: 0; }
+header label { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); font-size: .9rem; }
+#status { margin-left: auto; font-size: .9rem; color: var(--muted); }
+#status.error { color: var(--drop); font-weight: 600; }
+nav { padding: 8px 16px; display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--line); }
+nav a { color: var(--text); text-decoration: none; border: 1px solid var(--line); border-radius: 999px;
+  padding: 2px 10px; font-size: .85rem; background: var(--card); }
+nav a .n { color: var(--muted); }
+nav a.done { border-color: var(--keep); }
+main { padding: 0 16px 80px; max-width: 1200px; margin: 0 auto; }
+section { margin-top: 28px; scroll-margin-top: 70px; }
+section > h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.about { color: var(--muted); margin: 0 0 10px; font-size: .92rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 12px; font-size: .9rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: flex;
+  flex-direction: column; gap: 8px; border-left-width: 5px; }
+.card[data-choice=keep] { border-left-color: var(--keep); }
+.card[data-choice=replace] { border-left-color: var(--replace); }
+.card[data-choice=drop] { border-left-color: var(--drop); }
+.card h3 { margin: 0; font-size: 1rem; }
+audio { width: 100%; height: 36px; }
+.pair { display: grid; gap: 4px; font-size: .8rem; color: var(--muted); }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+fieldset legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+fieldset label { cursor: pointer; border: 1px solid var(--line); border-radius: 6px; padding: 3px 10px; font-size: .9rem; }
+fieldset input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+fieldset input:checked + span { font-weight: 700; }
+fieldset label:has(input:checked) { background: var(--line); }
+fieldset label:has(input[value=keep]:checked) { border-color: var(--keep); color: var(--keep); }
+fieldset label:has(input[value=replace]:checked) { border-color: var(--replace); color: var(--replace); }
+fieldset label:has(input[value=drop]:checked) { border-color: var(--drop); color: var(--drop); }
+fieldset label:has(input:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+textarea { width: 100%; min-height: 64px; resize: vertical; font: inherit; color: var(--text); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; }
+textarea:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible, audio:focus-visible {
+  outline: 2px solid var(--focus); outline-offset: 2px; }
+.label-text { font-size: .85rem; color: var(--muted); }
+.saved { font-size: .8rem; color: var(--muted); min-height: 1em; }
+.saved.error { color: var(--drop); }
+.history { font-size: .82rem; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 6px; }
+.history p { margin: 2px 0; }
+.proposal { margin-top: 12px; background: var(--card); border: 1px dashed var(--accent); border-radius: 10px; padding: 12px; }
+.proposal h3 { margin: 0 0 6px; font-size: 1rem; }
+.empty { padding: 40px 0; color: var(--muted); }
+.hidden { display: none !important; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Looper sounds</h1>
+  <label>Round <select id="round"></select></label>
+  <label><input type="checkbox" id="open-only"> Only sounds without a choice</label>
+  <span id="status" role="status" aria-live="polite"></span>
+</header>
+<nav id="nav" aria-label="Sections"></nav>
+<main id="main"><p class="empty">Loading…</p></main>
+<script>
+"use strict";
+const state = { data: null, round: 0, pending: new Map(), timers: new Map() };
+const $ = (sel, el = document) => el.querySelector(sel);
+const el = (tag, props = {}, ...kids) => {
+  const e = Object.assign(document.createElement(tag), props);
+  for (const k of kids) if (k != null) e.append(k);
+  return e;
+};
+const CHOICES = [["", "no choice"], ["keep", "keep"], ["replace", "replace"], ["drop", "drop"]];
+
+function status(text, error = false) {
+  const s = $("#status");
+  s.textContent = text;
+  s.classList.toggle("error", error);
+}
+
+function entry(round, sample) {
+  return state.data.feedback.entries.find(e => e.round === round && e.sample === sample);
+}
+function proposal(round, section) {
+  return state.data.feedback.proposals.find(p => p.round === round && p.section === section);
+}
+function time(iso) {
+  return new Date(iso).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+}
+
+/* The same sample in the latest earlier round: the "before" of a changed sound. */
+function before(id) {
+  for (const r of state.data.rounds.filter(r => r < state.round).reverse()) {
+    for (const sec of state.data.manifests[r].sections) {
+      const s = sec.samples.find(x => x.id === id);
+      if (s) return { round: r, file: s.file };
+    }
+  }
+  return null;
+}
+
+async function post(key, body, mark) {
+  state.pending.set(key, body);
+  mark.textContent = "Saving…";
+  mark.classList.remove("error");
+  try {
+    const r = await fetch("/api/feedback", {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
+    });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status);
+    if (state.pending.get(key) === body) state.pending.delete(key);
+    const list = body.kind === "sample" ? state.data.feedback.entries : state.data.feedback.proposals;
+    const match = body.kind === "sample"
+      ? e => e.round === body.round && e.sample === body.sample
+      : p => p.round === body.round && p.section === body.section;
+    const item = body.kind === "sample"
+      ? { round: body.round, sample: body.sample, choice: body.choice, text: body.text, time: j.saved }
+      : { round: body.round, section: body.section, text: body.text, time: j.saved };
+    const i = list.findIndex(match);
+    if (i >= 0) list[i] = item; else list.push(item);
+    mark.textContent = "Saved " + time(j.saved);
+    status("All saved " + time(j.saved));
+    updateNav();
+  } catch (err) {
+    mark.textContent = "Not saved (" + err.message + "). Trying again…";
+    mark.classList.add("error");
+    status("Not saved: is tools/audition.py running?", true);
+    setTimeout(() => { if (state.pending.get(key) === body) post(key, body, mark); }, 3000);
+  }
+}
+
+function later(key, fn, ms = 700) {
+  clearTimeout(state.timers.get(key));
+  state.timers.set(key, setTimeout(() => { state.timers.delete(key); fn(); }, ms));
+}
+function now(key, fn) {
+  clearTimeout(state.timers.get(key));
+  state.timers.delete(key);
+  fn();
+}
+
+function player(file, label) {
+  return el("audio", { controls: true, preload: "none", src: "/audio/round-" + file.round + "/" + file.file,
+    ariaLabel: label });
+}
+
+function card(sec, s) {
+  const r = state.round;
+  const e = entry(r, s.id) || { choice: "", text: "" };
+  const c = el("article", { className: "card" });
+  c.dataset.choice = e.choice;
+  c.dataset.id = s.id;
+  const mark = el("div", { className: "saved" }, e.time ? "Saved " + time(e.time) : "");
+  mark.setAttribute("aria-live", "polite");
+  const send = () => post("s:" + s.id, {
+    kind: "sample", round: r, sample: s.id,
+    choice: $("input:checked", c)?.value ?? "", text: $("textarea", c).value
+  }, mark);
+
+  const prev = before(s.id);
+  const audio = prev
+    ? el("div", { className: "pair" },
+        el("span", {}, "before (round " + prev.round + ")"), player(prev, s.label + ", before"),
+        el("span", {}, "after (round " + r + ")"), player({ round: r, file: s.file }, s.label + ", after"))
+    : player({ round: r, file: s.file }, s.label);
+
+  const fs = el("fieldset", {}, el("legend", {}, "Choice for " + s.label));
+  for (const [v, t] of CHOICES) {
+    const input = el("input", { type: "radio", name: "c-" + s.id, value: v, checked: e.choice === v });
+    input.addEventListener("change", () => { c.dataset.choice = v; now("s:" + s.id, send); });
+    fs.append(el("label", {}, input, el("span", {}, t)));
+  }
+
+  const taId = "t-" + s.id;
+  const ta = el("textarea", { id: taId, value: e.text, placeholder: "What is good, what is wrong, a better slot…" });
+  ta.addEventListener("input", () => later("s:" + s.id, send));
+  ta.addEventListener("blur", () => { if (state.timers.has("s:" + s.id)) now("s:" + s.id, send); });
+
+  const old = state.data.feedback.entries.filter(x => x.sample === s.id && x.round < r && (x.choice || x.text));
+  const hist = old.length ? el("div", { className: "history" }, ...old.map(x =>
+    el("p", {}, "Round " + x.round + ": " + (x.choice || "no choice") + (x.text ? " — " + x.text : "")))) : null;
+
+  c.append(el("h3", {}, s.label), audio, fs,
+    el("label", { htmlFor: taId, className: "label-text" }, "Feedback"), ta, mark);
+  if (hist) c.append(hist);
+  return c;
+}
+
+function section(sec) {
+  const r = state.round;
+  const out = el("section", { id: sec.id });
+  out.setAttribute("aria-labelledby", "h-" + sec.id);
+  out.append(el("h2", { id: "h-" + sec.id }, sec.title), el("p", { className: "about" }, sec.about));
+  if (sec.row) out.append(el("div", { className: "row" }, el("span", {}, "All in a row:"),
+    el("div", { style: "flex:1;min-width:240px" }, player({ round: r, file: sec.row }, sec.title + ", all in a row"))));
+  out.append(el("div", { className: "grid" }, ...sec.samples.map(s => card(sec, s))));
+
+  const p = proposal(r, sec.id) || { text: "" };
+  const mark = el("div", { className: "saved" }, p.time ? "Saved " + time(p.time) : "");
+  mark.setAttribute("aria-live", "polite");
+  const taId = "p-" + sec.id;
+  const ta = el("textarea", { id: taId, value: p.text,
+    placeholder: "New sounds you want to hear as candidates, one per line…" });
+  const send = () => post("p:" + sec.id, { kind: "proposal", round: r, section: sec.id, text: ta.value }, mark);
+  ta.addEventListener("input", () => later("p:" + sec.id, send));
+  ta.addEventListener("blur", () => { if (state.timers.has("p:" + sec.id)) now("p:" + sec.id, send); });
+  out.append(el("div", { className: "proposal" },
+    el("h3", {}, el("label", { htmlFor: taId }, "Proposals: new sounds for " + sec.title)), ta, mark));
+  return out;
+}
+
+function updateNav() {
+  const nav = $("#nav");
+  nav.replaceChildren(...state.data.manifests[state.round].sections.map(sec => {
+    const done = sec.samples.filter(s => entry(state.round, s.id)?.choice).length;
+    const a = el("a", { href: "#" + sec.id, className: done === sec.samples.length ? "done" : "" },
+      sec.title + " ", el("span", { className: "n" }, done + "/" + sec.samples.length));
+    return a;
+  }));
+  filter();
+}
+
+function filter() {
+  const only = $("#open-only").checked;
+  for (const c of document.querySelectorAll(".card"))
+    c.classList.toggle("hidden", only && c.dataset.choice !== "");
+}
+
+function render() {
+  const m = state.data.manifests[state.round];
+  $("#main").replaceChildren(...m.sections.map(section));
+  updateNav();
+}
+
+async function load() {
+  try {
+    const r = await fetch("/api/state");
+    state.data = await r.json();
+  } catch (err) {
+    $("#main").replaceChildren(el("p", { className: "empty" }, "Cannot reach tools/audition.py. Start it and reload."));
+    return;
+  }
+  const rs = state.data.rounds;
+  if (!rs.length) {
+    $("#main").replaceChildren(el("p", { className: "empty" }, "No round yet: run render_looper."));
+    return;
+  }
+  const sel = $("#round");
+  sel.replaceChildren(...rs.map(n => el("option", { value: n, textContent: "" + n })));
+  state.round = rs[rs.length - 1];
+  sel.value = state.round;
+  render();
+}
+
+$("#round").addEventListener("change", e => { state.round = +e.target.value; render(); });
+$("#open-only").addEventListener("change", filter);
+document.addEventListener("play", e => {
+  for (const a of document.querySelectorAll("audio")) if (a !== e.target) a.pause();
+}, true);
+window.addEventListener("beforeunload", e => {
+  if (state.pending.size || state.timers.size) { e.preventDefault(); e.returnValue = ""; }
+});
+load();
+</script>
+</body>
+</html>
