@@ -1,0 +1,1175 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "round": 1,
+      "sample": "keys-8bit-6",
+      "file": "round-1/keys-8bit-6.wav",
+      "choice": "drop",
+      "text": "too short, will never use it"
+    },
+    {
+      "round": 1,
+      "sample": "keys-8bit-1",
+      "file": "round-1/keys-8bit-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-8bit-2",
+      "file": "round-1/keys-8bit-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-8bit-3",
+      "file": "round-1/keys-8bit-3.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-8bit-4",
+      "file": "round-1/keys-8bit-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-8bit-5",
+      "file": "round-1/keys-8bit-5.wav",
+      "choice": "replace",
+      "text": "sounds nice but not like 8 bit. can you make it more 8-bitty?"
+    },
+    {
+      "round": 1,
+      "sample": "keys-8bit-7",
+      "file": "round-1/keys-8bit-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-8bit-8",
+      "file": "round-1/keys-8bit-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-1",
+      "file": "round-1/keys-lofi-1.wav",
+      "choice": "keep",
+      "text": "Rhodes and Wurli are very similar. Anything we can do to distinguish them more?"
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-2",
+      "file": "round-1/keys-lofi-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-3",
+      "file": "round-1/keys-lofi-3.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-4",
+      "file": "round-1/keys-lofi-4.wav",
+      "choice": "drop",
+      "text": "does not fit the lofi vibe"
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-5",
+      "file": "round-1/keys-lofi-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-6",
+      "file": "round-1/keys-lofi-6.wav",
+      "choice": "replace",
+      "text": "even softer, please. Feels like the 8 bit organ"
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-7",
+      "file": "round-1/keys-lofi-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "keys-lofi-8",
+      "file": "round-1/keys-lofi-8.wav",
+      "choice": "drop",
+      "text": "same as the warm pad"
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-1",
+      "file": "round-1/lead-8bit-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-2",
+      "file": "round-1/lead-8bit-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-3",
+      "file": "round-1/lead-8bit-3.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-4",
+      "file": "round-1/lead-8bit-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-5",
+      "file": "round-1/lead-8bit-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-6",
+      "file": "round-1/lead-8bit-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-7",
+      "file": "round-1/lead-8bit-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-8bit-8",
+      "file": "round-1/lead-8bit-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-1",
+      "file": "round-1/lead-lofi-1.wav",
+      "choice": "replace",
+      "text": "a bit less soft and more high end"
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-2",
+      "file": "round-1/lead-lofi-2.wav",
+      "choice": "replace",
+      "text": "a bit less muted. Is it warbling? It shouldn't so much"
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-3",
+      "file": "round-1/lead-lofi-3.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-4",
+      "file": "round-1/lead-lofi-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-5",
+      "file": "round-1/lead-lofi-5.wav",
+      "choice": "replace",
+      "text": "improve the sound, can you make it more metallic?"
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-6",
+      "file": "round-1/lead-lofi-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-7",
+      "file": "round-1/lead-lofi-7.wav",
+      "choice": "replace",
+      "text": "remove the glide"
+    },
+    {
+      "round": 1,
+      "sample": "lead-lofi-8",
+      "file": "round-1/lead-lofi-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-1",
+      "file": "round-1/bass-8bit-1.wav",
+      "choice": "replace",
+      "text": "too much high end, sounds almost like a lead, especially on orba speaker"
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-2",
+      "file": "round-1/bass-8bit-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-3",
+      "file": "round-1/bass-8bit-3.wav",
+      "choice": "drop",
+      "text": "sub is not for orba speaker"
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-4",
+      "file": "round-1/bass-8bit-4.wav",
+      "choice": "drop",
+      "text": "that's not a bass"
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-5",
+      "file": "round-1/bass-8bit-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-6",
+      "file": "round-1/bass-8bit-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-7",
+      "file": "round-1/bass-8bit-7.wav",
+      "choice": "keep",
+      "text": "no, that's not lofi"
+    },
+    {
+      "round": 1,
+      "sample": "bass-8bit-8",
+      "file": "round-1/bass-8bit-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-1",
+      "file": "round-1/bass-lofi-1.wav",
+      "choice": "replace",
+      "text": "too much high end. upright is lower and less high end"
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-2",
+      "file": "round-1/bass-lofi-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-3",
+      "file": "round-1/bass-lofi-3.wav",
+      "choice": "drop",
+      "text": "sub makes no sense on orba"
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-4",
+      "file": "round-1/bass-lofi-4.wav",
+      "choice": "replace",
+      "text": "too low, remove glide"
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-5",
+      "file": "round-1/bass-lofi-5.wav",
+      "choice": "replace",
+      "text": "too high"
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-6",
+      "file": "round-1/bass-lofi-6.wav",
+      "choice": "replace",
+      "text": "possibly too high?"
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-7",
+      "file": "round-1/bass-lofi-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "bass-lofi-8",
+      "file": "round-1/bass-lofi-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-1",
+      "file": "round-1/drums-8bit-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-2",
+      "file": "round-1/drums-8bit-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-3",
+      "file": "round-1/drums-8bit-3.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-4",
+      "file": "round-1/drums-8bit-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-5",
+      "file": "round-1/drums-8bit-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-6",
+      "file": "round-1/drums-8bit-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-7",
+      "file": "round-1/drums-8bit-7.wav",
+      "choice": "replace",
+      "text": "sounds more like a snare than a clap. but probably fine"
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-8",
+      "file": "round-1/drums-8bit-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-8bit-groove",
+      "file": "round-1/drums-8bit-groove.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-1",
+      "file": "round-1/drums-lofi-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-2",
+      "file": "round-1/drums-lofi-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-3",
+      "file": "round-1/drums-lofi-3.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-4",
+      "file": "round-1/drums-lofi-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-5",
+      "file": "round-1/drums-lofi-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-6",
+      "file": "round-1/drums-lofi-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-7",
+      "file": "round-1/drums-lofi-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-8",
+      "file": "round-1/drums-lofi-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "drums-lofi-groove",
+      "file": "round-1/drums-lofi-groove.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 1,
+      "sample": "looper-click",
+      "file": "round-1/looper-click.wav",
+      "choice": "replace",
+      "text": "more wooden click like"
+    },
+    {
+      "round": 1,
+      "sample": "looper-clear-instrument",
+      "file": "round-1/looper-clear-instrument.wav",
+      "choice": "replace",
+      "text": "something more neutral, no 8 bit style"
+    },
+    {
+      "round": 1,
+      "sample": "looper-clear-pattern",
+      "file": "round-1/looper-clear-pattern.wav",
+      "choice": "replace",
+      "text": "something more neutral, no 8 bit style"
+    },
+    {
+      "round": 1,
+      "sample": "knock-lofi-chimes",
+      "file": "round-1/knock-lofi-chimes.wav",
+      "choice": "replace",
+      "text": "maybe let'S try the chimes a bit slower"
+    },
+    {
+      "round": 2,
+      "sample": "keys-8bit-5",
+      "file": "round-2/keys-8bit-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-8bit-6-harpsichord",
+      "file": "round-2/keys-8bit-6-harpsichord.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-8bit-6-chip-piano",
+      "file": "round-2/keys-8bit-6-chip-piano.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-8bit-6-chip-brass",
+      "file": "round-2/keys-8bit-6-chip-brass.wav",
+      "choice": "replace",
+      "text": "what is this echo? maybe without echo?"
+    },
+    {
+      "round": 2,
+      "sample": "keys-lofi-1",
+      "file": "round-2/keys-lofi-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-lofi-2",
+      "file": "round-2/keys-lofi-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-lofi-6",
+      "file": "round-2/keys-lofi-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-lofi-4-celesta",
+      "file": "round-2/keys-lofi-4-celesta.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-lofi-4-clavinet",
+      "file": "round-2/keys-lofi-4-clavinet.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "keys-lofi-4-harmonium",
+      "file": "round-2/keys-lofi-4-harmonium.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "lead-lofi-1",
+      "file": "round-2/lead-lofi-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "lead-lofi-2",
+      "file": "round-2/lead-lofi-2.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "lead-lofi-5",
+      "file": "round-2/lead-lofi-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "lead-lofi-7",
+      "file": "round-2/lead-lofi-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "lead-lofi-sax",
+      "file": "round-2/lead-lofi-sax.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "lead-lofi-rhodes",
+      "file": "round-2/lead-lofi-rhodes.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-8bit-1",
+      "file": "round-2/bass-8bit-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-8bit-3-growl",
+      "file": "round-2/bass-8bit-3-growl.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-8bit-3-picked",
+      "file": "round-2/bass-8bit-3-picked.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-8bit-3-saw",
+      "file": "round-2/bass-8bit-3-saw.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-1",
+      "file": "round-2/bass-lofi-1.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-4",
+      "file": "round-2/bass-lofi-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-5",
+      "file": "round-2/bass-lofi-5.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-6",
+      "file": "round-2/bass-lofi-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-3-oc2",
+      "file": "round-2/bass-lofi-3-oc2.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-3-picked",
+      "file": "round-2/bass-lofi-3-picked.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-3-plucky",
+      "file": "round-2/bass-lofi-3-plucky.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-1-octave-down",
+      "file": "round-2/bass-lofi-1-octave-down.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-5-octave-down",
+      "file": "round-2/bass-lofi-5-octave-down.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "bass-lofi-6-octave-down",
+      "file": "round-2/bass-lofi-6-octave-down.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "drums-8bit-7-clap",
+      "file": "round-2/drums-8bit-7-clap.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "drums-lofi-4",
+      "file": "round-2/drums-lofi-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "drums-lofi-7",
+      "file": "round-2/drums-lofi-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "drums-lofi-groove-4",
+      "file": "round-2/drums-lofi-groove-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "looper-click",
+      "file": "round-2/looper-click.wav",
+      "choice": "drop",
+      "text": "more wooden"
+    },
+    {
+      "round": 2,
+      "sample": "looper-click-wood",
+      "file": "round-2/looper-click-wood.wav",
+      "choice": "keep",
+      "text": "perfect"
+    },
+    {
+      "round": 2,
+      "sample": "looper-click-tick",
+      "file": "round-2/looper-click-tick.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "looper-clear-instrument-thud",
+      "file": "round-2/looper-clear-instrument-thud.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "looper-clear-pattern-fall",
+      "file": "round-2/looper-clear-pattern-fall.wav",
+      "choice": "replace",
+      "text": "maybe just 2x the soft wooden thud?"
+    },
+    {
+      "round": 2,
+      "sample": "knock-lofi-rattle",
+      "file": "round-2/knock-lofi-rattle.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "knock-lofi-chimes-slow",
+      "file": "round-2/knock-lofi-chimes-slow.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 2,
+      "sample": "knock-lofi-crackle",
+      "file": "round-2/knock-lofi-crackle.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "keys-8bit-6",
+      "file": "round-3/keys-8bit-6.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "keys-lofi-4",
+      "file": "round-3/keys-lofi-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "keys-lofi-8",
+      "file": "round-3/keys-lofi-8.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "lead-lofi-4",
+      "file": "round-3/lead-lofi-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "bass-8bit-4",
+      "file": "round-3/bass-8bit-4.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "bass-8bit-3",
+      "file": "round-3/bass-8bit-3.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "bass-lofi-1",
+      "file": "round-3/bass-lofi-1.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "bass-lofi-3",
+      "file": "round-3/bass-lofi-3.wav",
+      "choice": "replace",
+      "text": "too present probably. We could keep it if we need to fill a slot"
+    },
+    {
+      "round": 3,
+      "sample": "bass-lofi-5",
+      "file": "round-3/bass-lofi-5.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "bass-lofi-5-triangle",
+      "file": "round-3/bass-lofi-5-triangle.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "bass-lofi-5-muted-synth",
+      "file": "round-3/bass-lofi-5-muted-synth.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "drums-8bit-7",
+      "file": "round-3/drums-8bit-7.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "looper-clear-pattern",
+      "file": "round-3/looper-clear-pattern.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "looper-clear-instrument",
+      "file": "round-3/looper-clear-instrument.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "looper-click",
+      "file": "round-3/looper-click.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 3,
+      "sample": "knock-lofi",
+      "file": "round-3/knock-lofi.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "bass-lofi-3",
+      "file": "round-4/bass-lofi-3.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-c-song",
+      "file": "round-4/lead13-1-c-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-c-alone",
+      "file": "round-4/lead13-1-c-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-b-song",
+      "file": "round-4/lead13-1-b-song.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-b-alone",
+      "file": "round-4/lead13-1-b-alone.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-a-song",
+      "file": "round-4/lead13-1-a-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-today-alone",
+      "file": "round-4/lead13-1-today-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-today-song",
+      "file": "round-4/lead13-1-today-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-1-a-alone",
+      "file": "round-4/lead13-1-a-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-2-b-song",
+      "file": "round-4/lead13-2-b-song.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-2-b-alone",
+      "file": "round-4/lead13-2-b-alone.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-2-a-song",
+      "file": "round-4/lead13-2-a-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-2-today-alone",
+      "file": "round-4/lead13-2-today-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-2-today-song",
+      "file": "round-4/lead13-2-today-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-2-a-alone",
+      "file": "round-4/lead13-2-a-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-3-b-song",
+      "file": "round-4/lead13-3-b-song.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-3-b-alone",
+      "file": "round-4/lead13-3-b-alone.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-3-a-song",
+      "file": "round-4/lead13-3-a-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-3-today-alone",
+      "file": "round-4/lead13-3-today-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-3-today-song",
+      "file": "round-4/lead13-3-today-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-3-a-alone",
+      "file": "round-4/lead13-3-a-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-4-a-song",
+      "file": "round-4/lead13-4-a-song.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-4-wobble5",
+      "file": "round-4/lead13-4-wobble5.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-4-a-alone",
+      "file": "round-4/lead13-4-a-alone.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-4-today-song",
+      "file": "round-4/lead13-4-today-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-4-today-alone",
+      "file": "round-4/lead13-4-today-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-7-a-song",
+      "file": "round-4/lead13-7-a-song.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-7-b-alone",
+      "file": "round-4/lead13-7-b-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-7-b-song",
+      "file": "round-4/lead13-7-b-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-7-a-alone",
+      "file": "round-4/lead13-7-a-alone.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-7-today-song",
+      "file": "round-4/lead13-7-today-song.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-7-today-alone",
+      "file": "round-4/lead13-7-today-alone.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-7-wobble5",
+      "file": "round-4/lead13-7-wobble5.wav",
+      "choice": "drop",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-5-song",
+      "file": "round-4/lead13-5-song.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-6-song",
+      "file": "round-4/lead13-6-song.wav",
+      "choice": "keep",
+      "text": ""
+    },
+    {
+      "round": 4,
+      "sample": "lead13-8-song",
+      "file": "round-4/lead13-8-song.wav",
+      "choice": "keep",
+      "text": ""
+    }
+  ],
+  "proposals": [
+    {
+      "round": 1,
+      "section": "lead-lofi",
+      "text": "I would love a saxophone sound. And maybe a rhodes as lead instrument as well?"
+    },
+    {
+      "round": 1,
+      "section": "bass-lofi",
+      "text": "Boss OC-2 style bass sound would be cool."
+    },
+    {
+      "round": 1,
+      "section": "drums-lofi",
+      "text": "open hat instead of finger snap maybe? (open hat on position 4 directly after closed hat)"
+    },
+    {
+      "round": 2,
+      "section": "bass-8bit",
+      "text": "maybe a very clean pulse wave? "
+    }
+  ]
+}
