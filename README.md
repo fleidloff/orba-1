@@ -51,11 +51,11 @@ brew install arm-none-eabi-gcc arm-none-eabi-binutils python
 - This repository:
 
 ```bash
-git clone https://github.com/fleidloff/orba-custom-fw.git
+git clone https://github.com/fleidloff/orba-1.git
 ```
 
 ```bash
-cd orba-custom-fw
+cd orba-1
 ```
 
 ### 1. Read your HW version (stock firmware)
